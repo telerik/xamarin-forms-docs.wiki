@@ -70,14 +70,14 @@ Examples have title and group. If there are two examples that demonstrate the sa
 We can't add snippets with Xaml namespaces because we cant put comments inside tags, but we have a workaround for this limitation. All namespaces are defined in the SDKBrowser/Common/XmlNs.xml file. 
 
 > This requires all namespaces across the app to have the same name when defined in Xaml.  
-> **Telerik.XamarinForms.Chart** should always be named  **telerikChart**.
+> **Telerik.XamarinForms.DataControls** should always be named  **telerikDataControls**.
 
 We have also created a file that contains all namespaces defined in c#: SDKBrowser/Common/Usings.cs.
 
-Snippets are named after the Xaml name of the namespace prefixed with specifier. For example the snippet for Telerik.XamarinForms.Chart will have the following id:
+Snippets are named after the Xaml name of the namespace prefixed with specifier. For example the snippet for Telerik.XamarinForms.DataControls will have the following id:
 
-- Xaml: xmlns-telerikchart
-- C#: ns-telerikchart
+- Xaml: xmlns-telerikdatacontrols
+- C#: ns-telerikdatacontrols
 
 ### Getting started snippets
 
