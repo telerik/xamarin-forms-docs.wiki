@@ -1,8 +1,8 @@
 ## Devices for screenshots
 
-- Android: 768 x 1280
- - Mac: cmd + S;
- - Windows: take picture from the emulator settings
+- Android:
+ - Mac: Galaxy Nexus (4.65", 720 x 1280: xhdpi) cmd + S;
+ - Windows: 5" Marshmallow (6.0.0) XHDPI take picture from the emulator settings
 - iOS: iPhone 5
  - Mac: cmd + S
 - WP: 4 inch
