@@ -104,4 +104,5 @@ Examples:
     // >> dataform-grouplayouts-stacklayout-sourceitem
 
 In order to add a reference to a code snippet marked with comment use the following line in the md file:
+
     <snippet id='calendar-features-cellstyling-setstyleforcell'/>
