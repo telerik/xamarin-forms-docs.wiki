@@ -3,7 +3,7 @@
 - Android: 768 x 1280
  - Mac: cmd + S;
  - Windows: take picture from the emulator settings
-- iOS: iPhone 6
+- iOS: iPhone 5
  - Mac: cmd + S
 - WP: 4 inch
  - Windows: take picture from the emulator settings
