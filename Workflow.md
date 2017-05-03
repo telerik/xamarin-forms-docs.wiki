@@ -6,6 +6,7 @@
 1. Create a pull request. Make sure the base branch is **fixes**.
 1. Ping someone to review your pull request.
 1. After approving, merge the pull request.
+1. Delete your branch. It is already merged and no longer needed.
 1. Merge **fixes** into **development**.
 
 # I need to create articles that will be released with next major release
@@ -16,3 +17,4 @@
 1. Create a pull request. Make sure the base branch is **development**.
 1. Ping someone to review your pull request.
 1. After approving, merge the pull request.
+1. Delete your branch. It is already merged and no longer needed.
