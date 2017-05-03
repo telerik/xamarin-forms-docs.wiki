@@ -1,6 +1,6 @@
 This document describes how the branches in this repo should be used.
 
-We all agree that any changes to the repo should be made using pull requests and every pull request should be reviewed by at least one other person before approving. Direct commit to **master**, **fixes**, **development** or any **release** branch is not allowed.
+We all agree that any changes to the repo should be made using pull requests and every pull request should be reviewed by at least one other person before approving. Direct commit to **master**, **fixes** or **development** branch is not allowed.
 
 Here is how the mentioned branches should be used:
 
