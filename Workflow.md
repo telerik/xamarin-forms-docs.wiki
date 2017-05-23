@@ -1,4 +1,4 @@
-# I need to make a change that will be release as soon as possible
+# I need to make a change that will be released as soon as possible
 1. Pull latest changes in **fixes** branch.
 1. Create a new branch based on **fixes**.
 1. Implement the changes.
