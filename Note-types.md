@@ -16,11 +16,11 @@ Below you can find a simple use case as well as the appearance in the actual doc
 
 Declaration in Markdown:
 
-![note types](https://github.com/telerik/xamarin-forms-docs/blob/master/images/notetypes-mddeclaration.png)
+![note types](https://github.com/telerik/xamarin-forms-docs/blob/master/images/note-types/notetypes-mddeclaration.PNG)
 
 Actual Appearance:
 
-![actual appearance](https://github.com/telerik/xamarin-forms-docs/blob/master/images/notetypes-actualappearance.png)
+![actual appearance](https://github.com/telerik/xamarin-forms-docs/blob/master/images/note-types/notetypes-actualappearance.png)
 
 The notes are created through the alert_generator.rb and alert_processor.rb plugins in the /_plugins folder of the documentation. Their style can be altered through the styles.css file in the /_assets/stylesheets folder.  
 
