@@ -1,16 +1,14 @@
 ## Note Types
 
-There are 5 different type of notes that can be used within the documentation:
+This style guide recognizes four types of supplementary content: Note, Tip, Important, and Caution.
 
-- **">note"** - Use this type when you would like to share some information which the customers might find useful or interesting. 
+>Note - A block with the heading "Note" indicates neutral or positive information that emphasizes or supplements important points of the main text. A note supplies information that may apply only in special cases. Examples are memory limitations, equipment configurations, or details that apply to specific versions of a program.
 
-- **">"** - Similar to the note tag, you can share some useful information. Contrary to the note tag where an image is shown, this tag is just a blue container. However, they can be used in similar scenarios. 
+>Tip - A tip is a type of note that helps users apply the techniques and procedures described in the text to their specific needs. A tip suggests alternative methods that may not be obvious and helps users understand the benefits and capabilities of the product. A tip is not essential to the basic understanding of the text.
 
-- **">important"** - You can use this type of note for an important message that every user should have in mind when using the control/functionality as it might lead to unexpected behavior or unintended usage of the control.
+>Important - An Important block provides information that is essential to the completion of a task. Users can disregard information in a note and still complete a task, but they are not advised to disregard an important block.
 
-- **">caution"** - You can use it for breaking changes or similar events that will for sure affect the customers that are already using the control.
-
-- **">tip"** - Used for suggestions, advice, sharing a possible scenario, provide links to third party resources, etc.
+>Caution - A caution block advises users that failure to take or avoid a specific action could result in loss of data, unexpected results, errors, or irreversible changes. The term "Caution" is preferred over "Warning" because of ANSI 353.
 
 Below you can find a simple use case as well as the appearance in the actual documentation:
 
